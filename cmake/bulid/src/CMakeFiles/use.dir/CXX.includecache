@@ -1,0 +1,40 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../src/include/leida.hpp
+cstdint
+-
+vector
+-
+logger.hpp
+../src/include/logger.hpp
+
+../src/include/logger.hpp
+string
+-
+
+/home/mao/project/cmake/src/functions/leida.cpp
+leida.hpp
+/home/mao/project/cmake/src/functions/leida.hpp
+iostream
+-
+fcntl.h
+-
+termios.h
+-
+unistd.h
+-
+cstring
+-
+cmath
+-
+errno.h
+-
+cerrno
+-
+

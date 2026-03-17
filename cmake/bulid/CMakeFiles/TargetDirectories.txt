@@ -1,0 +1,5 @@
+/home/mao/project/cmake/bulid/CMakeFiles/rebuild_cache.dir
+/home/mao/project/cmake/bulid/CMakeFiles/edit_cache.dir
+/home/mao/project/cmake/bulid/src/CMakeFiles/rebuild_cache.dir
+/home/mao/project/cmake/bulid/src/CMakeFiles/edit_cache.dir
+/home/mao/project/cmake/bulid/src/CMakeFiles/use.dir
