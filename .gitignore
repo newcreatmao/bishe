@@ -1,0 +1,25 @@
+# build directory
+build/
+bulid/
+
+# cmake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# object files
+*.o
+*.out
+*.a
+*.so
+
+# logs
+*.log
+
+# editor files
+.vscode/
+.idea/
+
+# system files
+.DS_Store
